@@ -1,1 +1,1 @@
-knix wiki입니
+knix wiki입니다
